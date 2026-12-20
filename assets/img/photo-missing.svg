@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="照片暂不可用">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F5EEDF"/><stop offset="1" stop-color="#E9DFC9"/></linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="275" r="152" fill="#FFFDF7" opacity=".75"/>
+  <g fill="none" stroke="#C4A783" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="303" y="201" width="194" height="158" rx="27" fill="#F4E9D6"/>
+    <path d="M365 201l21-34h45l21 34"/>
+    <circle cx="400" cy="279" r="39" fill="#FFF9EC"/>
+    <path d="M329 315l48-46 37 34 30-27 39 38"/>
+  </g>
+  <circle cx="383" cy="270" r="6" fill="#7B8B73"/><path d="M383 264l4-11 10 5" fill="none" stroke="#7B8B73" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#A99376" font-family="Microsoft YaHei, PingFang SC, sans-serif" text-anchor="middle">
+    <text x="400" y="420" font-size="27" font-weight="700" letter-spacing="3">这张照片暂时看不到啦</text>
+    <text x="400" y="456" font-size="16" opacity=".75">可能是文件被移动，或浏览器清理了本地存储</text>
+  </g>
+</svg>

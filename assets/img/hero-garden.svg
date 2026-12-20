@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" fill="none">
+  <defs>
+    <linearGradient id="petalRose" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE6EC"/>
+      <stop offset="1" stop-color="#F4B5C6"/>
+    </linearGradient>
+    <linearGradient id="petalPeach" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF0DA"/>
+      <stop offset="1" stop-color="#F7C9A9"/>
+    </linearGradient>
+    <linearGradient id="petalButter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF7D9"/>
+      <stop offset="1" stop-color="#F7D993"/>
+    </linearGradient>
+    <linearGradient id="leafRose" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FAD8E0"/>
+      <stop offset="1" stop-color="#EDB7C5"/>
+    </linearGradient>
+    <linearGradient id="leafPeach" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE8D1"/>
+      <stop offset="1" stop-color="#F3CDB2"/>
+    </linearGradient>
+    <path id="leaf" d="M0 0C12-19 37-22 57-1 38 17 15 18 0 0Z"/>
+    <g id="star">
+      <path d="M0-7C1.1-1.4 1.4-1.1 7 0 1.4 1.1 1.1 1.4 0 7-1.1 1.4-1.4 1.1-7 0-1.4-1.1-1.1-1.4 0-7Z"/>
+    </g>
+  </defs>
+
+  <!-- translucent watercolour washes, kept soft so there is no hard white disc -->
+  <path d="M56 180C64 97 138 34 222 38c59 3 104 37 108 78 5 49-46 84-121 86-65 2-130-6-153-22Z" fill="#FFF1F5" opacity=".62"/>
+  <path d="M228 164c29-21 73-22 91-3 16 17 7 37-26 43-41 7-89-18-65-40Z" fill="#FFEDDD" opacity=".62"/>
+
+  <!-- fine dotted botanical orbit -->
+  <path d="M44 179C76 78 176 22 304 51" stroke="#EAC4CE" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="1 10"/>
+  <path d="M88 58c18-18 44-30 72-34" stroke="#F0D6B6" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="1 9"/>
+
+  <!-- stems -->
+  <g stroke="#DAB3A1" stroke-width="2.3" stroke-linecap="round">
+    <path d="M79 192c32-17 58-48 92-69 45-27 88-46 135-78"/>
+    <path d="M211 130c29 2 52-4 75-13"/>
+    <path d="M105 174c-2-25-9-48 6-76"/>
+    <path d="M185 124c-4-26-1-42 12-60"/>
+  </g>
+
+  <!-- leaves: rose / peach alternating -->
+  <use href="#leaf" transform="translate(105 166) rotate(-34) scale(.92)" fill="url(#leafRose)"/>
+  <use href="#leaf" transform="translate(135 139) rotate(35) scale(.88)" fill="url(#leafPeach)"/>
+  <use href="#leaf" transform="translate(164 117) rotate(-38) scale(.84)" fill="url(#leafRose)"/>
+  <use href="#leaf" transform="translate(202 101) rotate(32) scale(.8)" fill="url(#leafPeach)"/>
+  <use href="#leaf" transform="translate(250 78) rotate(-28) scale(.72)" fill="url(#leafRose)"/>
+  <use href="#leaf" transform="translate(280 60) rotate(22) scale(.64)" fill="url(#leafPeach)"/>
+  <use href="#leaf" transform="translate(258 124) rotate(-18) scale(.64)" fill="url(#leafRose)"/>
+  <use href="#leaf" transform="translate(109 140) rotate(-158) scale(.56)" fill="url(#leafPeach)"/>
+  <use href="#leaf" transform="translate(198 91) rotate(122) scale(.6)" fill="url(#leafRose)"/>
+
+  <!-- main rose blossom -->
+  <g transform="translate(223 77)">
+    <g fill="url(#petalRose)" stroke="#F1B8C7" stroke-width="1">
+      <ellipse cx="0" cy="-27" rx="18" ry="24"/>
+      <ellipse cx="0" cy="-27" rx="18" ry="24" transform="rotate(60)"/>
+      <ellipse cx="0" cy="-27" rx="18" ry="24" transform="rotate(120)"/>
+      <ellipse cx="0" cy="-27" rx="18" ry="24" transform="rotate(180)"/>
+      <ellipse cx="0" cy="-27" rx="18" ry="24" transform="rotate(240)"/>
+      <ellipse cx="0" cy="-27" rx="18" ry="24" transform="rotate(300)"/>
+    </g>
+    <g fill="#FFD7E2">
+      <ellipse cx="0" cy="-17" rx="11" ry="15" transform="rotate(30)"/>
+      <ellipse cx="0" cy="-17" rx="11" ry="15" transform="rotate(90)"/>
+      <ellipse cx="0" cy="-17" rx="11" ry="15" transform="rotate(150)"/>
+      <ellipse cx="0" cy="-17" rx="11" ry="15" transform="rotate(210)"/>
+      <ellipse cx="0" cy="-17" rx="11" ry="15" transform="rotate(270)"/>
+      <ellipse cx="0" cy="-17" rx="11" ry="15" transform="rotate(330)"/>
+    </g>
+    <circle r="14" fill="#FFE4AE" stroke="#F2C88C"/>
+    <g fill="#DBA675">
+      <circle cx="-5" cy="-4" r="1.7"/><circle cx="4" cy="-6" r="1.5"/><circle cx="6" cy="4" r="1.4"/><circle cx="-3" cy="6" r="1.5"/>
+    </g>
+  </g>
+
+  <!-- smaller peach blossom -->
+  <g transform="translate(293 112)">
+    <g fill="url(#petalPeach)" stroke="#F1CBAA" stroke-width="1">
+      <ellipse cx="0" cy="-16" rx="11" ry="16"/>
+      <ellipse cx="0" cy="-16" rx="11" ry="16" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-16" rx="11" ry="16" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-16" rx="11" ry="16" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-16" rx="11" ry="16" transform="rotate(288)"/>
+    </g>
+    <circle r="8.5" fill="#F6C6B5"/>
+    <circle r="4.5" fill="#E7B37F"/>
+  </g>
+
+  <!-- little butter blossom on the left sprig -->
+  <g transform="translate(111 92)">
+    <g fill="url(#petalButter)" stroke="#ECCE91" stroke-width="1">
+      <ellipse cx="0" cy="-13" rx="8.5" ry="13"/>
+      <ellipse cx="0" cy="-13" rx="8.5" ry="13" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-13" rx="8.5" ry="13" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-13" rx="8.5" ry="13" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-13" rx="8.5" ry="13" transform="rotate(288)"/>
+    </g>
+    <circle r="7" fill="#F0BB8C"/>
+    <circle r="3.4" fill="#DBA574"/>
+  </g>
+
+  <!-- closed buds -->
+  <g transform="translate(198 62) rotate(-28)">
+    <path d="M0 0C-6-10-5-21 0-27 6-21 7-10 0 0Z" fill="#F7C2D0" stroke="#EDB1C1"/>
+    <path d="M-8 0C-13-9-10-18-2-21c5 5 5 13 2 21Z" fill="#FBD7DF"/>
+  </g>
+  <g transform="translate(306 43) rotate(32)">
+    <path d="M0 0C-5-8-4-18 0-23 5-18 6-8 0 0Z" fill="url(#petalPeach)" stroke="#EFC6A9"/>
+  </g>
+
+  <!-- a few quiet sparkles -->
+  <g fill="#EDBDCC">
+    <use href="#star" transform="translate(68 68) scale(.8)"/>
+    <use href="#star" transform="translate(332 77) scale(.65)"/>
+    <use href="#star" transform="translate(162 44) scale(.55)"/>
+    <use href="#star" transform="translate(322 163) scale(.7)"/>
+  </g>
+  <g fill="#F0D2A6">
+    <circle cx="53" cy="126" r="2.6"/><circle cx="143" cy="76" r="2.1"/><circle cx="265" cy="35" r="2.4"/><circle cx="343" cy="126" r="2.1"/><circle cx="61" cy="95" r="1.8"/>
+  </g>
+</svg>

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 880" role="img" aria-label="趴在草堆里叼着草茎的兔子插画">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EEE1BF"/><stop offset="1" stop-color="#D9C490"/></linearGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF3DF"/><stop offset="1" stop-color="#E7C9A4"/></linearGradient>
+    <radialGradient id="blush" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#E18B79" stop-opacity=".55"/><stop offset="1" stop-color="#E18B79" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="880" fill="url(#bg)"/>
+  <circle cx="661" cy="153" r="162" fill="#F6EACF" opacity=".5"/>
+  <circle cx="118" cy="663" r="190" fill="#C9AD77" opacity=".32"/>
+  <g fill="none" stroke="#F8EDD6" stroke-width="3" stroke-linecap="round" opacity=".6">
+    <path d="M 68 113 C 89 81 116 65 150 61"/><path d="M 680 260 C 707 232 734 222 762 224"/>
+  </g>
+
+  <!-- hay pile background -->
+  <g fill="none" stroke-linecap="round">
+    <g stroke="#BA9653" stroke-width="8">
+      <path d="M 26 539 C 98 498 178 488 249 498"/><path d="M 26 575 C 109 538 190 541 266 557"/>
+      <path d="M 555 470 C 627 437 704 450 771 498"/><path d="M 588 517 C 657 485 729 502 785 554"/>
+      <path d="M 122 617 C 210 583 286 590 367 620"/><path d="M 440 609 C 545 574 643 593 711 644"/>
+    </g>
+    <g stroke="#E9C77F" stroke-width="7">
+      <path d="M 93 472 C 139 431 197 423 256 438"/><path d="M 320 451 C 393 421 464 434 528 469"/>
+      <path d="M 60 588 C 127 562 203 567 270 595"/><path d="M 533 540 C 619 510 700 532 756 586"/>
+      <path d="M 21 641 C 104 623 187 642 259 686"/><path d="M 562 649 C 645 624 722 652 787 703"/>
+      <path d="M 83 674 C 153 664 221 701 278 759"/><path d="M 490 695 C 576 672 666 706 721 771"/>
+    </g>
+    <g stroke="#F5DDA1" stroke-width="6">
+      <path d="M 26 507 C 83 480 138 475 193 483"/><path d="M 580 462 C 642 443 697 456 738 492"/>
+      <path d="M 34 616 C 99 586 151 588 209 612"/><path d="M 608 607 C 672 589 725 615 769 659"/>
+      <path d="M 127 701 C 202 700 267 746 303 806"/><path d="M 488 734 C 556 706 623 736 677 796"/>
+    </g>
+    <g stroke="#A17F49" stroke-width="5" opacity=".62">
+      <path d="M 7 694 C 71 672 121 688 168 726"/><path d="M 611 693 C 678 685 733 713 766 758"/>
+    </g>
+  </g>
+
+  <!-- body in hay -->
+  <g>
+    <path d="M 160 493 C 173 386 310 338 445 358 C 590 377 692 473 673 608 C 649 702 428 719 288 673 C 201 642 145 581 160 493Z" fill="url(#fur)"/>
+    <ellipse cx="603" cy="514" rx="76" ry="69" fill="#FFF4E3"/>
+    <circle cx="644" cy="477" r="29" fill="#F8E9D4"/>
+    <circle cx="576" cy="465" r="27" fill="#FAEDD9"/>
+
+    <!-- ears -->
+    <path d="M 216 348 C 154 303 141 205 173 169 C 226 183 274 267 276 332 C 276 371 238 382 216 348Z" fill="#E9CCAA"/>
+    <path d="M 226 320 C 181 276 174 218 188 196 C 222 213 249 273 247 316 C 246 340 234 340 226 320Z" fill="#D3A28A"/>
+    <path d="M 307 324 C 304 232 351 141 403 131 C 446 168 420 267 362 337 C 340 364 308 352 307 324Z" fill="#E9CCAA"/>
+    <path d="M 339 305 C 339 243 365 177 394 164 C 418 187 398 256 363 312 C 350 334 337 325 339 305Z" fill="#D3A28A"/>
+
+    <!-- head -->
+    <path d="M 138 429 C 134 348 207 292 309 295 C 410 294 480 349 480 428 C 481 509 410 570 302 571 C 202 571 142 514 138 429Z" fill="url(#fur)"/>
+    <!-- patches -->
+    <ellipse cx="241" cy="414" rx="56" ry="50" fill="#D7B18E" opacity=".82"/>
+    <ellipse cx="393" cy="414" rx="51" ry="47" fill="#D7B18E" opacity=".78"/>
+    <!-- eyes (happy crescent) -->
+    <path d="M 212 410 C 226 391 250 392 266 412" fill="none" stroke="#2E2922" stroke-width="10" stroke-linecap="round"/>
+    <path d="M 365 412 C 381 391 407 391 423 410" fill="none" stroke="#2E2922" stroke-width="10" stroke-linecap="round"/>
+    <path d="M 219 388 L 213 380 M 252 388 L 258 379 M 373 390 L 368 380 M 409 389 L 415 379" stroke="#7C5B43" stroke-width="4" stroke-linecap="round" opacity=".62"/>
+    <!-- cheeks -->
+    <ellipse cx="190" cy="482" rx="57" ry="43" fill="#FFF6E8"/><ellipse cx="419" cy="481" rx="54" ry="42" fill="#FFF6E8"/>
+    <ellipse cx="208" cy="489" rx="33" ry="23" fill="url(#blush)"/><ellipse cx="418" cy="490" rx="31" ry="22" fill="url(#blush)"/>
+    <!-- nose + mouth -->
+    <path d="M 275 453 C 288 443 312 442 327 452 C 322 469 309 479 300 479 C 291 478 279 468 275 453Z" fill="#C37D76"/>
+    <path d="M 300 479 L 300 493" fill="none" stroke="#694B3B" stroke-width="4.2" stroke-linecap="round"/>
+    <!-- hay sprig in mouth -->
+    <g>
+      <path d="M 300 491 C 330 513 382 524 453 498" fill="none" stroke="#9B7B43" stroke-width="8" stroke-linecap="round"/>
+      <path d="M 300 491 C 330 513 382 524 453 498" fill="none" stroke="#F0D084" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M 373 512 C 392 501 405 489 412 473 M 408 509 C 428 508 443 497 457 480 M 427 501 C 443 496 453 488 466 470" fill="none" stroke="#DDB966" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 377 515 L 385 530 M 415 509 L 424 525" fill="none" stroke="#BF9653" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <path d="M 321 492 C 332 503 347 507 365 507" fill="none" stroke="#694B3B" stroke-width="4" stroke-linecap="round"/>
+    <!-- whiskers -->
+    <g fill="none" stroke="#8C6E56" stroke-width="3" stroke-linecap="round" opacity=".5">
+      <path d="M 166 462 C 135 452 108 450 85 455"/><path d="M 164 480 C 134 482 107 490 87 502"/>
+      <path d="M 444 462 C 475 453 506 452 531 458"/><path d="M 445 480 C 478 483 503 491 524 503"/>
+    </g>
+    <!-- front paws buried in hay -->
+    <ellipse cx="229" cy="604" rx="71" ry="35" fill="#FFF2DD" transform="rotate(-6 229 604)"/>
+    <ellipse cx="425" cy="621" rx="69" ry="35" fill="#FFF2DD" transform="rotate(5 425 621)"/>
+    <path d="M 215 628 L 214 640 M 241 631 L 240 643 M 414 646 L 414 659 M 441 643 L 442 656" stroke="#C9A380" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- hay wisps in front -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M 38 722 C 105 676 190 701 238 780" stroke="#DDBB76" stroke-width="9"/>
+      <path d="M 44 722 C 111 681 188 708 228 774" stroke="#F0D69B" stroke-width="4"/>
+      <path d="M 495 776 C 559 712 634 723 691 773" stroke="#C59F5B" stroke-width="9"/>
+      <path d="M 496 772 C 560 716 632 728 684 770" stroke="#EBCB88" stroke-width="4"/>
+      <path d="M 307 739 C 357 710 419 717 460 759 M 336 783 C 390 752 449 755 494 792" stroke="#E7C67F" stroke-width="7"/>
+      <path d="M 177 742 C 203 720 229 717 254 725 M 527 711 C 547 689 571 680 597 681" stroke="#C7A05B" stroke-width="6"/>
+      <path d="M 78 708 C 89 677 111 658 140 650 M 624 708 C 643 675 663 661 690 657" stroke="#DAB66F" stroke-width="7"/>
+    </g>
+  </g>
+
+  <!-- tiny floating hay and hearts -->
+  <g fill="#F7EBD2" opacity=".9">
+    <path d="M 93 243 C 99 225 116 216 136 218 C 130 237 116 248 93 243Z"/>
+    <path d="M 681 362 C 693 348 711 345 728 351 C 719 368 700 375 681 362Z" opacity=".7"/>
+    <circle cx="720" cy="192" r="6"/><circle cx="63" cy="354" r="5"/><circle cx="125" cy="185" r="4"/>
+  </g>
+  <g fill="none" stroke="#F7EBD2" stroke-width="3.5" stroke-linecap="round" opacity=".7">
+    <path d="M 70 399 L 70 416 M 62 408 L 79 408"/><path d="M 734 289 L 734 303 M 727 296 L 741 296"/>
+  </g>
+</svg>

@@ -1,0 +1,61 @@
+{
+  "name": "苜苜 · 科学养兔手账",
+  "short_name": "苜苜",
+  "description": "兔兔的科学喂养手账：每日问卷、换粮计划、体重、兔粮成分、健康观察、提醒和成长相册。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./#/today",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FFF8F1",
+  "theme_color": "#D8778C",
+  "categories": ["lifestyle", "health", "utilities"],
+  "icons": [
+    {
+      "src": "assets/img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/img/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "每日照护问卷",
+      "short_name": "每日问卷",
+      "url": "./#/coach",
+      "icons": [{ "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "记录体重",
+      "short_name": "记体重",
+      "url": "./#/weight",
+      "icons": [{ "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "今日喂养方案",
+      "short_name": "今日喂养",
+      "url": "./#/feeding",
+      "icons": [{ "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "成长相册",
+      "short_name": "相册",
+      "url": "./#/album",
+      "icons": [{ "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

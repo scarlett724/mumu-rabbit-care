@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 920" role="img" aria-label="雨天里在窗台看雨的兔子背影插画">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B9C9CB"/><stop offset="1" stop-color="#95ABB0"/></linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#829FA8"/><stop offset="1" stop-color="#C6D6D7"/></linearGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="0.8" y2="1"><stop offset="0" stop-color="#FFF1DC"/><stop offset="1" stop-color="#E2C7A5"/></linearGradient>
+    <radialGradient id="cushion" cx=".45" cy=".3" r=".8"><stop offset="0" stop-color="#F1E4CF"/><stop offset="1" stop-color="#C9B89F"/></radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <rect width="800" height="920" fill="url(#wall)"/>
+  <g opacity=".17" stroke="#F3F7F3" stroke-width="3"><path d="M0 110H800M0 750H800M70 0V920M730 0V920"/></g>
+
+  <!-- big window -->
+  <g transform="translate(110 82)">
+    <rect x="0" y="0" width="580" height="510" rx="14" fill="#DCE5DF"/>
+    <rect x="19" y="19" width="542" height="472" rx="4" fill="url(#sky)"/>
+    <!-- distant trees / roofs -->
+    <g opacity=".7">
+      <path d="M19 369 C90 332 155 354 220 370 C286 385 340 341 406 354 C474 368 516 339 561 325 L561 491 L19 491Z" fill="#6D8E93"/>
+      <path d="M 57 361 L 57 296 L 122 296 L 122 372Z" fill="#557980"/><path d="M 43 299 L 90 259 L 137 299Z" fill="#476970"/>
+      <rect x="72" y="317" width="16" height="21" fill="#E8D49F" opacity=".8"/>
+      <path d="M 382 345 L 382 289 L 443 289 L 443 345Z" fill="#5C7F86"/><path d="M 367 291 L 412 251 L 458 291Z" fill="#4B6D74"/>
+      <ellipse cx="502" cy="351" rx="49" ry="68" fill="#51777B"/><ellipse cx="542" cy="375" rx="38" ry="49" fill="#5D8287"/>
+    </g>
+    <!-- rainy haze -->
+    <rect x="19" y="19" width="542" height="472" fill="#DDE9E8" opacity=".21"/>
+    <!-- rain streaks -->
+    <g stroke="#ECF5F3" stroke-width="3" stroke-linecap="round" opacity=".55">
+      <path d="M 61 68 L 46 117"/><path d="M 112 125 L 96 177"/><path d="M 187 72 L 172 118"/><path d="M 262 151 L 244 208"/><path d="M 336 80 L 321 124"/><path d="M 421 131 L 404 185"/><path d="M 491 55 L 474 108"/><path d="M 94 247 L 76 303"/><path d="M 224 273 L 205 329"/><path d="M 308 330 L 288 391"/><path d="M 470 230 L 451 289"/><path d="M 520 319 L 501 379"/><path d="M 152 371 L 136 416"/><path d="M 386 414 L 368 469"/>
+    </g>
+    <!-- window drops -->
+    <g fill="#ECF4F1" opacity=".55">
+      <circle cx="141" cy="147" r="5"/><circle cx="143" cy="176" r="4"/><circle cx="271" cy="92" r="4"/><circle cx="346" cy="219" r="6"/><circle cx="348" cy="248" r="4"/><circle cx="453" cy="175" r="5"/><circle cx="457" cy="205" r="4"/><circle cx="68" cy="331" r="5"/><circle cx="402" cy="356" r="4"/><circle cx="476" cy="85" r="4"/><circle cx="234" cy="209" r="3.5"/>
+    </g>
+    <!-- mullions -->
+    <rect x="283" y="19" width="12" height="472" fill="#DCE5DF"/>
+    <rect x="19" y="239" width="542" height="12" fill="#DCE5DF"/>
+    <rect x="-13" y="506" width="606" height="27" rx="8" fill="#F0F1E9"/>
+    <path d="M -4 534 C 102 545 476 546 586 534 L 570 559 L 12 559Z" fill="#CCD9D5" opacity=".75"/>
+  </g>
+
+  <!-- light wall accents -->
+  <g fill="#F7F2E7" opacity=".35"><circle cx="86" cy="163" r="7"/><circle cx="730" cy="311" r="5"/><circle cx="708" cy="691" r="6"/></g>
+
+  <!-- windowsill -->
+  <rect x="51" y="638" width="698" height="36" rx="9" fill="#E7D8C3"/>
+  <rect x="74" y="674" width="652" height="36" fill="#BFA88E"/>
+  <rect x="0" y="710" width="800" height="210" fill="#C6B39D"/>
+  <rect x="0" y="710" width="800" height="19" fill="#E2D2BD"/>
+  <g opacity=".28" stroke="#8C7964" stroke-width="3"><path d="M0 778H800M0 843H800M0 893H800M132 710V920M322 710V920M516 710V920M698 710V920"/></g>
+
+  <!-- plant pot right -->
+  <g transform="translate(641 440)">
+    <g fill="none" stroke="#425F57" stroke-width="6" stroke-linecap="round">
+      <path d="M68 192 C64 127 48 84 22 45"/><path d="M73 193 C78 128 100 85 129 53"/><path d="M72 195 C77 154 71 119 60 91"/>
+    </g>
+    <g fill="#63867A"><ellipse cx="24" cy="61" rx="20" ry="41" transform="rotate(-33 24 61)"/><ellipse cx="17" cy="105" rx="17" ry="35" transform="rotate(-48 17 105)"/><ellipse cx="119" cy="65" rx="19" ry="39" transform="rotate(37 119 65)"/><ellipse cx="111" cy="108" rx="17" ry="34" transform="rotate(55 111 108)"/><ellipse cx="65" cy="91" rx="15" ry="37" transform="rotate(4 65 91)"/></g>
+    <g fill="#86A79A" opacity=".72"><ellipse cx="15" cy="95" rx="6" ry="23" transform="rotate(-48 15 95)"/><ellipse cx="135" cy="103" rx="6" ry="23" transform="rotate(55 135 103)"/></g>
+    <path d="M32 190 L106 190 L93 270 C86 291 47 291 42 269Z" fill="#87958B"/>
+    <path d="M24 186 C50 175 89 175 115 186 L109 204 C84 194 54 194 30 205Z" fill="#A5B3A7"/>
+    <path d="M48 224 C64 231 82 231 95 223" fill="none" stroke="#C4D0C2" stroke-width="4" stroke-linecap="round" opacity=".65"/>
+  </g>
+
+  <!-- round cushion -->
+  <ellipse cx="395" cy="723" rx="234" ry="55" fill="#7C6E60" opacity=".35"/>
+  <ellipse cx="383" cy="704" rx="219" ry="55" fill="url(#cushion)"/>
+  <ellipse cx="383" cy="701" rx="188" ry="41" fill="none" stroke="#FFF4E2" stroke-width="4" stroke-dasharray="3 12" stroke-linecap="round" opacity=".7"/>
+
+  <!-- bunny from behind looking out window -->
+  <g>
+    <!-- tail -->
+    <circle cx="460" cy="631" r="45" fill="#FFF4E3"/>
+    <circle cx="481" cy="616" r="19" fill="#F7E7D0"/><circle cx="448" cy="613" r="16" fill="#F9EBD8"/>
+    <!-- body -->
+    <path d="M 264 523 C 269 447 322 413 388 432 C 451 449 479 550 463 624 C 454 681 403 700 346 696 C 283 692 236 649 242 586 C 244 558 253 541 264 523Z" fill="url(#fur)"/>
+    <path d="M 284 602 C 323 629 398 637 440 609" fill="none" stroke="#E2C7A5" stroke-width="3" stroke-linecap="round" opacity=".45"/>
+    <!-- left floppy ear from back -->
+    <path d="M 289 436 C 243 413 218 469 214 532 C 212 575 231 592 254 568 C 283 537 305 473 305 446 C 303 438 298 435 289 436Z" fill="#E1C4A0"/>
+    <path d="M 276 470 C 255 481 240 521 237 548 C 244 562 258 545 270 515 C 279 493 284 476 276 470Z" fill="#C99A80"/>
+    <!-- upright right ear from behind -->
+    <path d="M 361 443 C 350 374 367 269 402 251 C 440 268 446 365 417 448 C 402 479 372 477 361 443Z" fill="#E7CCAB"/>
+    <path d="M 381 434 C 374 372 385 298 404 282 C 425 302 427 368 408 430 C 401 451 383 452 381 434Z" fill="#D3A88D"/>
+    <path d="M 389 407 C 387 360 394 323 404 303" fill="none" stroke="#E9C9AE" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+    <!-- small back-of-head fluff -->
+    <g fill="#FFF3E0"><circle cx="299" cy="458" r="19"/><circle cx="344" cy="447" r="22"/><circle cx="326" cy="478" r="20"/></g>
+    <!-- tiny forepaw resting on sill cushion edge -->
+    <ellipse cx="303" cy="695" rx="39" ry="15" fill="#F8E9D5"/>
+    <path d="M 294 703 L 293 710 M 309 705 L 309 712" stroke="#D2AF8E" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- little mug left -->
+  <g transform="translate(112 622)">
+    <path d="M 0 0 C 22 -8 68 -8 88 0 L 80 71 C 58 83 28 83 8 71Z" fill="#EEDFC8"/>
+    <path d="M 86 16 C 128 13 137 66 86 64" fill="none" stroke="#E3D1B8" stroke-width="10" stroke-linecap="round"/>
+    <ellipse cx="44" cy="1" rx="44" ry="12" fill="#F8EEDC"/>
+    <ellipse cx="44" cy="4" rx="33" ry="8" fill="#9A6A4D"/>
+    <path d="M 37 -15 C 29 -28 42 -34 34 -47 M 56 -16 C 47 -30 61 -36 54 -51" fill="none" stroke="#F1EFE8" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+  </g>
+
+  <!-- foreground rain/window reflection -->
+  <g fill="none" stroke="#DFEBE8" stroke-width="3" stroke-linecap="round" opacity=".2"><path d="M 29 702 C 177 685 292 698 405 714"/><path d="M 454 733 C 588 719 695 707 774 681"/></g>
+</svg>
